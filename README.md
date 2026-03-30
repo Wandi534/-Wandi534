@@ -37,5 +37,5 @@ Currently applying to contribute to Learning Unlimited ESP-Website
   improving WCAG contrast compliance
 
 ## Get In Touch
-- 📧 luyandamahlangu16@gmail.com
-- 🐙 GitHub: [@Wandi534](https://github.com/Wandi534)
+- luyandamahlangu16@gmail.com
+- GitHub: [@Wandi534](https://github.com/Wandi534)
