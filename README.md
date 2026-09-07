@@ -1,38 +1,39 @@
 # -Wandi534
 # Hi, I'm Luyanda Mahlangu 
 
-Final year Multimedia Design student at the University of 
-Johannesburg, specializing in UI/UX Design and Frontend Development.
+**Junior Software Developer** building web applications and games.
 
-## About Me
--  Studying Multimedia Design at University of Johannesburg
--  UI/UX Designer with Figma experience
--  Frontend Developer (HTML, CSS, JavaScript, Python)
--  Based in Johannesburg, South Africa
--  Currently contributing to open source via Google Summer of Code 2026
+Final-year Digital Media student at University of Johannesburg. 
+I ship real projects—from client websites to browser games to 3D applications.
 
-## Skills
-**Design**
-- Figma
-- UI/UX Design
-- Accessibility (WCAG 2.1 AA)
-- Responsive Design
+##  Technical Skills
 
-**Development**
-- HTML5
-- CSS3
-- JavaScript
-- Python
-- Bootstrap
-- Git & GitHub
+**Languages:** JavaScript • Python • C# • HTML5 • CSS3
 
-## Open Source
-### Google Summer of Code 2026
-Currently applying to contribute to Learning Unlimited ESP-Website
+**Frontend & Design:** Responsive Design • Figma • CSS Grid & Flexbox • Component Architecture
 
--  Identified and fixed accessibility bug 
-  [Issue #5528](https://github.com/learning-unlimited/ESP-Website/issues/5528)
--  Submitted 
+**Development & Deployment:** Git & GitHub • Netlify • API Integration • Formspree • SEO
+
+**Game Development:** Unity Engine • 3D Architecture • Game Mechanics
+
+## Shipped Projects
+
+- **[Indumiso Day Care Centre](https://indumisodaycarecentre.org)** — Responsive website with multi-step form & live updates
+- **[Bhoyi Accountants](https://bhoyiaccountants.co.za)** — Multi-page site with dynamic nav & financial news integration
+- **[Number Blaster](https://number-blaster-2s.netlify.app/)** — Browser-based maths arcade game
+- **[Last Stand](https://laststand-game.netlify.app/)** — JavaScript survival shooter with wave mechanics
+- **The Witcher** — 3D game in Unity (in progress)
+
+##  Certifications
+
+- Programming & GRIT Bootcamp (Distinction) — GRIT Lab Africa
+- FNB App Academy — Currently Enrolled
+- Web Development & Intro to Coding — SheCodes Foundation
+
+##  Based in Johannesburg, South Africa
+
+📧 [luyandamahlangu16@gmail.com](mailto:luyandamahlangu16@gmail.com)
+🌐 [Portfolio](https://luyandawandi.netlify.app)
   [PR #1](https://github.com/Wandi534/ESP-Website/pull/1) 
   improving WCAG contrast compliance
 
